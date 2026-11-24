@@ -1,0 +1,40 @@
+[project]
+name = "feedback-nlp-engine"
+version = "0.1.0"
+description = "Customer Feedback Sentiment & NLP Analytics Engine — fine-tuned Transformer, spaCy/NLTK preprocessing, Plotly/Matplotlib dashboards, and FastAPI REST service."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "accelerate>=1.0.0",
+    "datasets>=3.0.0",
+    "en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl",
+    "fastapi>=0.115.0",
+    "httpx>=0.27.0",
+    "matplotlib>=3.9.0",
+    "nltk>=3.9.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "plotly>=5.24.0",
+    "pydantic>=2.9.0",
+    "scikit-learn>=1.5.0",
+    "spacy>=3.8.0",
+    "torch>=2.5.0",
+    "transformers>=4.46.0",
+    "uvicorn>=0.32.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

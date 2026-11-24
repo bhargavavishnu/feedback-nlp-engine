@@ -1,0 +1,72 @@
+{
+  "total_reviews": 10000,
+  "complaint_themes": [
+    {
+      "cluster_id": 0,
+      "theme": "Media & Entertainment Content Dissatisfaction",
+      "negative_review_count": 2978,
+      "share_of_negative_reviews": 0.5956,
+      "top_terms": [
+        "movie",
+        "just",
+        "like",
+        "bad",
+        "don",
+        "film",
+        "time",
+        "good"
+      ],
+      "product_recommendation": "Improve content previews, edition/format metadata, and clear genre expectations on catalog pages."
+    },
+    {
+      "cluster_id": 1,
+      "theme": "Book Pacing, Editing & Content Expectations",
+      "negative_review_count": 1465,
+      "share_of_negative_reviews": 0.293,
+      "top_terms": [
+        "book",
+        "read",
+        "books",
+        "reading",
+        "author",
+        "like",
+        "read book",
+        "story"
+      ],
+      "product_recommendation": "Surface sample chapters, binding/print specs, and verified reader summaries prominently prior to checkout."
+    },
+    {
+      "cluster_id": 2,
+      "theme": "Product Fit, Leakage & Material Performance",
+      "negative_review_count": 557,
+      "share_of_negative_reviews": 0.1114,
+      "top_terms": [
+        "diapers",
+        "baby",
+        "pampers",
+        "dry",
+        "baby dry",
+        "diaper",
+        "swaddlers",
+        "cruisers"
+      ],
+      "product_recommendation": "Tighten supplier batch QA tolerances, update weight/sizing charts, and flag formula or fit changes on listings."
+    }
+  ],
+  "topic_counts": {
+    "negative": {
+      "Customer Support & Refunds": 320,
+      "Build Quality & Defects": 623,
+      "Sizing, Fit & Compatibility": 496,
+      "Shipping & Packaging": 549,
+      "Value & Product Experience": 3012
+    },
+    "positive": {
+      "Customer Support & Refunds": 105,
+      "Build Quality & Defects": 269,
+      "Sizing, Fit & Compatibility": 410,
+      "Shipping & Packaging": 493,
+      "Value & Product Experience": 3723
+    }
+  }
+}
