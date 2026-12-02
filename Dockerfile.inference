@@ -17,4 +17,4 @@ COPY scripts/fetch_model.py /app/scripts/fetch_model.py
 COPY deploy/model-release.json /app/deploy/model-release.json
 RUN python scripts/fetch_model.py
 EXPOSE 8000
-CMD ["sh", "-c", "exec uvicorn feedback_engine.api:app --host 0.0.0.0 --port ${PORT:-8000} --workers 1"]
+CMD ["sh", "-c", "exec uvicorn feedback_engine.deployment:app --host 0.0.0.0 --port ${PORT:-8000} --workers 1"]

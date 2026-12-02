@@ -37,6 +37,14 @@ def main() -> None:
         "recipe": "Original DistilBERT training recipe: 8,000 training reviews, 2 epochs, 2,000 held-out tests; original preprocessing benchmarks and topic classifier.",
         "execution": "Single-process CPU loader; original model and training algorithms unchanged.",
         "dataset": metrics["dataset"],
+        "recipe_sha256": {
+            name: sha256(ROOT / name)
+            for name in [
+                "src/feedback_engine/train.py", "src/feedback_engine/dataset.py",
+                "src/feedback_engine/preprocess.py", "src/feedback_engine/api.py",
+                "scripts/train_single_process.py",
+            ]
+        },
         "dataset_sha256": {name: sha256(ROOT / "data" / name) for name in ["train.parquet", "test.parquet"]},
         "held_out_sentiment_accuracy": metrics["held_out_sentiment_accuracy"],
         "held_out_topic_accuracy": metrics["held_out_topic_accuracy"],
