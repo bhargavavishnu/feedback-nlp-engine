@@ -1,0 +1,4 @@
+{
+  "status": "training",
+  "note": "The full original training recipe is running. Do not mark inference live before a checksum-pinned model release is installed and verified."
+}
