@@ -4,8 +4,26 @@ Inference is serialized and batches use small groups. Every result is produced
 by the original ModelBundlePredictor; no fallback classifier is substituted.
 """
 from threading import Lock
+from pathlib import Path
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 from feedback_engine.api import DEFAULT_MODEL_DIR, ModelBundlePredictor, app
+
+WEB_DIR = Path(__file__).parent / "web"
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["https://ivishnu.kesug.com"],
+    allow_methods=["POST"],
+    allow_headers=["Content-Type"],
+)
+app.mount("/assets", StaticFiles(directory=WEB_DIR / "assets"), name="web-assets")
+
+
+@app.get("/", include_in_schema=False)
+def visitor_interface():
+    return FileResponse(WEB_DIR / "index.html")
 
 
 class SerializedPredictor:

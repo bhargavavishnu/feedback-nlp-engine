@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101914">
+  <title>Feedback NLP Engine</title>
+  <link rel="stylesheet" href="assets/app.css?v=1">
+  <script src="assets/app.js?v=1" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <a class="wordmark" href="https://ivishnu.kesug.com/" target="_top"><span aria-hidden="true">◈</span> Feedback NLP Engine</a>
+      <a href="https://ivishnu.kesug.com/project-feedback-nlp-engine.html" target="_top">About the project</a>
+    </header>
+    <main>
+      <section class="intro">
+        <p class="eyebrow">CUSTOMER FEEDBACK ANALYSIS</p>
+        <h1>Understand a<br><em>customer review.</em></h1>
+        <p class="description">Paste a product review to see its sentiment and main topic.</p>
+      </section>
+      <div class="workspace">
+        <section class="input-card" aria-labelledby="review-heading">
+          <div class="card-heading"><h2 id="review-heading">Your review</h2><span class="small-label">Product feedback</span></div>
+          <form id="analysis-form">
+            <label class="sr-only" for="review">Customer review</label>
+            <textarea id="review" name="review" minlength="2" maxlength="3000" required placeholder="What did the customer say about the product?" aria-describedby="review-help"></textarea>
+            <div class="input-meta"><span id="review-help">Best for short product reviews.</span><span id="character-count">0 / 3,000</span></div>
+            <div class="actions"><button id="analyze" type="submit" disabled>Analyze feedback <span aria-hidden="true" class="button-icon">✦</span></button><button id="clear" type="button" class="secondary">Clear</button></div>
+          </form>
+          <div class="status-row"><span id="activity" class="activity" aria-hidden="true"></span><p id="status" role="status" aria-live="polite">Ready when you are.</p></div>
+        </section>
+        <section class="result-card" aria-labelledby="result-heading">
+          <div class="card-heading"><h2 id="result-heading">Analysis</h2><span class="small-label" id="result-label">Awaiting a review</span></div>
+          <div id="empty-state" class="empty-state"><span class="empty-symbol" aria-hidden="true">◌</span><h3>A clearer view of the feedback.</h3><p>Your review’s sentiment, confidence and topic will appear here.</p></div>
+          <div id="result" hidden tabindex="-1">
+            <p class="result-caption">OVERALL SENTIMENT</p><h3 id="sentiment"></h3>
+            <div class="confidence-heading"><span>Model confidence</span><strong id="confidence"></strong></div>
+            <div class="confidence-track" aria-hidden="true"><span id="confidence-bar"></span></div>
+            <div class="topic-panel"><span>Main topic</span><strong id="topic"></strong></div>
+            <p class="confidence-note">Confidence is the model’s score for this review, not a guarantee of correctness.</p>
+          </div>
+        </section>
+      </div>
+      <details class="model-details"><summary>About this analysis</summary><p>Predictions come from the live, fine-tuned DistilBERT sentiment model and trained topic classifier. The model achieved <strong>91.70% sentiment accuracy</strong> on 2,000 held-out reviews after training on 8,000 product reviews. Topic labels follow the project’s feedback categories.</p><p>Free hosting may take a few minutes to wake after inactivity.</p><div class="detail-links"><a href="https://ivishnu.kesug.com/apps/feedback/interactive_dashboard.html" target="_blank" rel="noopener">Training dashboard</a><a href="https://github.com/bhargavavishnu/feedback-nlp-engine" target="_blank" rel="noopener">Source code</a><a href="https://ivishnu-feedback-nlp.onrender.com/docs" target="_blank" rel="noopener">Developer API docs</a></div></details>
+    </main>
+    <footer><span>Feedback NLP Engine</span><span>Real model predictions · Free cloud hosting</span></footer>
+  </div>
+</body>
+</html>
