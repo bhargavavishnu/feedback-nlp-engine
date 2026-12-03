@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-12-03T01:30:15.780982+00:00",
+  "training_source_commit": "cd57d630de19ce0361e60045aba222e9cc474f6b",
+  "recipe": "Original DistilBERT training recipe: 8,000 training reviews, 2 epochs, 2,000 held-out tests; original preprocessing benchmarks and topic classifier.",
+  "execution": "Single-process CPU loader; original model and training algorithms unchanged.",
+  "dataset": "fancyzhx/amazon_polarity (10,000 balanced product reviews)",
+  "recipe_sha256": {
+    "src/feedback_engine/train.py": "e5c900072742df4362bb3b51c13d319031059ec390315e803e322a683f3bfc28",
+    "src/feedback_engine/dataset.py": "facaed2cb25f710563b72a02e1e3f510009f4b4320d58fbe29ab7d56f949c8df",
+    "src/feedback_engine/preprocess.py": "700ccbdcd97366feed0a00f0c1fdc83088a0701e3cd13871facf94c79ed125ae",
+    "src/feedback_engine/api.py": "8ce89a0066b5999d0df7ab418bd53bfff767e6e6616dadf376304125b9705632",
+    "scripts/train_single_process.py": "29f83c40e6ba65ba7e790fa209a307088db40030ccdfabc295b39bb7fbeb865c"
+  },
+  "dataset_sha256": {
+    "train.parquet": "b0e3d67b9229cfbc30ee3ed7d6389707b3044d054be4f4c89c811743d9dd02dc",
+    "test.parquet": "556359a6759a12391af5bdea473297c7d5d2536bf7082f9784779ce309c3b979"
+  },
+  "held_out_sentiment_accuracy": 0.917,
+  "held_out_topic_accuracy": 0.7745
+}

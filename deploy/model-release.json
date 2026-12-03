@@ -1,4 +1,5 @@
 {
-  "status": "training",
-  "note": "The full original training recipe is running. Do not mark inference live before a checksum-pinned model release is installed and verified."
+  "tag": "nlp-model-2026-12-03",
+  "url": "https://github.com/bhargavavishnu/feedback-nlp-engine/releases/download/nlp-model-2026-12-03/feedback-nlp-model-2026-12-03.zip",
+  "sha256": "d732c72564e8ac8224ed648848aba9de3caad676b158cf0297c88a2c263ad51a"
 }
